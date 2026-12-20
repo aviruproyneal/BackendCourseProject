@@ -27,3 +27,25 @@ h1 {
   margin-bottom: 0.5rem;
   font-size: 2.75rem;
 }
+
+form {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 2rem;
+}
+
+input, textarea, button {
+  font: inherit;
+  padding: 0.5rem;
+  border: 1px solid #849589;
+  border-radius: 0.25rem;
+  min-width: 0;
+}
+
+button {
+  justify-self: start;
+  background: #275943;
+  color: white;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
