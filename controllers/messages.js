@@ -15,7 +15,7 @@ function saveMessage(req, res) {
     messages.push({ name: name.trim(), email: email.trim(), message: message.trim() });
     fs.writeFileSync(file + '.tmp', JSON.stringify(messages, null, 2) + '\n');
     fs.renameSync(file + '.tmp', file);
-    res.send('Thank you for your message.');
+    res.redirect('/contact');
   } catch {
     res.status(500).send('Unable to save your message.');
   }
