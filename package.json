@@ -1,0 +1,9 @@
+{
+  "name": "fitness-log",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A fitness journal for workouts, sleep, meals, and health notes.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
